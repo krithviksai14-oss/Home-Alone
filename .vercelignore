@@ -1,0 +1,12 @@
+.venv
+**/.venv
+node_modules
+**/node_modules
+frontend/dist
+frontend/public/models
+**/__pycache__
+**/*.pyc
+backend/.env
+backend/yolov8n.pt
+backend/app/uploads
+.git

@@ -1,0 +1,28 @@
+# Environments & secrets
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Python
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Node / Frontend build & generated models
+node_modules/
+**/node_modules/
+frontend/dist/
+frontend/public/models/
+
+# Local runtime uploads / local JSON fallback DB
+backend/app/uploads/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.vercel/
